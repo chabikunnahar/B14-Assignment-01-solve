@@ -16,16 +16,17 @@
     border: none;
     cursor: pointer;
 }
+
 header{
     max-width: 1320px;
     margin: 30px auto;
 }
 nav{
     display: flex;
-    justify-content: space-around;
+    justify-content:space-between;
     align-items: center;
 }
-ul{
+ nav ul{
     display: flex;
     list-style: none;
     gap:24px;
@@ -77,7 +78,14 @@ ul li a{
     font-size:56px ;
     font-weight:bold ;
     color: rgba(0, 1, 2, 1);
+}
+.title-mar{
     margin-bottom: 50px;
+}
+.section-des{
+    margin-top: 10px;
+    color: rgba(87, 87, 87, 1);
+    text-align: center;
 }
 .cards{
    display: grid;
@@ -118,4 +126,85 @@ ul li a{
        font-size: 14px;
        color: rgba(87, 87, 87, 1);
     /* font-weight:700; */
+}
+
+/* spot */
+.spot{
+    margin-bottom: 60px;
+}
+.Card{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.Card-spot{
+    padding: 32px;
+    background-color: rgba(229, 231, 235, 1);
+     border-radius: 12px;
+
+}
+
+.Card-spot div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Card-spot h5{
+ color: rgba(136, 136, 136, 1);
+ font-size: 18px;
+ font-weight: 700;
+}
+.Card-spot h2{
+    font-size: 44px ;
+    font-weight:bold ;
+    color: rgba(13, 27, 42, 1);
+}
+.Card-spot p{
+    color: rgba(136, 136, 136, 1);
+    font-size:18px ;
+    /* font-weight: 700; */
+
+}
+.Card-spot ul li{
+    margin-bottom: 10px;
+    color: rgba(51, 51, 51, 1);
+    font-size: 18px;
+    
+}
+hr{
+    margin: 20px 0;
+    color: rgba(229, 231, 235, 1);
+    opacity: 30%;
+}
+.Card-spot ul{
+padding-left: 20px;
+
+}
+.Card-2{
+    background-color: rgba(13, 27, 42, 1);
+}
+.Card-2 ul li{
+    color: #FFFFFF;
+}
+.spot-button{
+    padding: 11px 100px;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 8px;
+    color: rgba(37, 99, 235, 1);
+    background-color:#FFFFFF ;
+    border: 2px solid rgba(37, 99, 235, 1);
+    margin: 20px 0;
+}
+.spot-btn-2{
+    background-color: rgba(37, 99, 235, 1);
+    color: #FFFFFF;
+}
+.Card-2 h2 {
+    color: #FFFFFF;
+}
+.Card-2 h5{
+ color: rgba(147, 197, 253, 1);
 }
