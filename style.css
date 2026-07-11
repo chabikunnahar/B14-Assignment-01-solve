@@ -197,6 +197,7 @@ padding-left: 20px;
     background-color:#FFFFFF ;
     border: 2px solid rgba(37, 99, 235, 1);
     margin: 20px 0;
+    cursor: pointer;
 }
 .spot-btn-2{
     background-color: rgba(37, 99, 235, 1);
@@ -208,3 +209,37 @@ padding-left: 20px;
 .Card-2 h5{
  color: rgba(147, 197, 253, 1);
 }
+.clr{
+    color: rgba(255, 255, 255, 0.4);
+}
+footer {
+    background-color: rgba(0, 25, 49, 1);
+    padding: 40px 0;
+    color: white;
+}
+.footer-content,hr, .foot {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer-links h4 {
+    font-size: 20px;
+    margin-bottom:10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+}
+.social-icons a{
+    color: white;
+    margin-right: 15px;
+    font-size: 20px;
+    text-decoration: none;
+}
+ .foot div{
+    display: flex;
+    gap: 30px;
+ }  
