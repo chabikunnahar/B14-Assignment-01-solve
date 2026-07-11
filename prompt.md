@@ -1,0 +1,1 @@
+give me a sponsor section for my devconf website with a title (our proud sponsors) and 3 row for platinum partners , gold partners and silver partners  and bg clr should have (purple and dark blue gradiant )using html and css
