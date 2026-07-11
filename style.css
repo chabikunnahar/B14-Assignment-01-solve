@@ -3,3 +3,33 @@
     padding: 0px;
     font-family: "Inter", sans-serif;
 }
+.arimo{
+     font-family: "Arimo", sans-serif;
+}
+.primary-button{
+    background-color: rgba(29, 78, 216, 1);
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 24px;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+}
+header{
+    max-width: 1320px;
+    margin: 30px auto;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap:24px;
+}
+ul li a{
+    text-decoration: none;
+}
